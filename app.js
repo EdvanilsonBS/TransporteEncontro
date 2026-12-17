@@ -1,6 +1,6 @@
 // --- Supabase (Settings > API no painel do Supabase). Deixe SB_URL vazio para ver o modo demonstração.
-const SB_URL = 'https://bgffdyrpavhmbsvpyitn.supabase.co';
-const SB_KEY = 'sb_publishable_UjZa7ykJtFkpmXsyirHrgw_pHlNVszx'; // chave pública: pode ficar no site
+const SB_URL = '';
+const SB_KEY = ''; // chave pública: pode ficar no site
 const DEMO = !SB_URL;
 
 // --- Passageiro
